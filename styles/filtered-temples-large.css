@@ -10,7 +10,7 @@
     }
 
     nav {
-        display: flex !important;
+        display: flex;
     }
 
     nav ul {
