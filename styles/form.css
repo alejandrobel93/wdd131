@@ -176,4 +176,10 @@ input[type="submit"]:hover,
     .confirmation-card {
         padding: 2rem;
     }
+
+    .checkbox-group {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.6rem 1.25rem;
+    }
 }
